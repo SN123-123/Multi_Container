@@ -126,6 +126,7 @@ sudo ./engine stop gamma
 
 #### **8. Clean Teardown**
 ![s8](./screenshots/s8-1.png)
+![s8](./screenshots/s8-2.png)
 ---
 
 ### **Section 4: Engineering Analysis**
